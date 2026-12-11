@@ -1,16 +1,39 @@
-# Parallel Lab: Devin playbooks for the London AI x Science Hackathon
+<h1 align="center">Parallel Lab</h1>
 
-**Landing page: https://zakee47.github.io/devin-ai-science-lab/**
+<p align="center">
+  <b>Test five research ideas against one baseline, not one idea at a time.</b><br>
+  <sub>Seven Devin playbooks for the London AI × Science Hackathon</sub>
+</p>
 
-These playbooks let your team run Devin as a research lab. Five or more Devin sessions run in parallel, each tests a different idea for your track problem, and each one ends in a PR with a measured result. GPU work runs on Modal.
+<p align="center"><a href="https://zakee47.github.io/devin-ai-science-lab/"><b>Open the playbook library</b></a></p>
 
-## Install everything in one click
+![The Parallel Lab playbook library landing page](docs/readme/overview.jpg)
+
+## ▍The problem
+
+If five experiments all use different baselines, a pile of results doesn't tell you what to try next. Parallel Lab starts with one shared evaluation and has each child Devin test a different idea in its own branch. The intended output is a set of pull requests with measured results and a leaderboard you can compare against the baseline. GPU work runs on Modal.
+
+```mermaid
+flowchart LR
+    A["Track question"] --> B["Shared evaluation and baseline"]
+    B --> C["Five or more independent experiments"]
+    C --> D["One measured result per PR"]
+    D --> E["Compare results on the leaderboard"]
+```
+
+## ▍The demo
+
+![The actual playbook library opening the catalog and copying experiment playbook Markdown](docs/readme/demo.gif)
+
+This capture shows the library and clipboard flow. It doesn't launch experiments or spend GPU credits.
+
+## ▍Install everything in one click
 
 Open the landing page and click **Add all 7 playbooks to Devin**. A Devin session starts and saves every playbook from [`playbooks/manifest.json`](playbooks/manifest.json) into your org, macros included.
 
 To add a single playbook instead, use that playbook's **Create in Devin** button on the landing page.
 
-## Playbooks
+## ▍Playbooks
 
 | Macro | Playbook | Use it to |
 |---|---|---|
@@ -24,7 +47,7 @@ To add a single playbook instead, use that playbook's **Create in Devin** button
 
 Idea starters for each track: [docs/track-ideas.md](docs/track-ideas.md)
 
-## Secrets (Devin Settings, then Secrets)
+## ▍Secrets (Devin Settings → Secrets)
 
 Child sessions can only use secrets saved in Devin, so add these before you launch parallel sessions. Secrets pasted into chat won't reach them.
 
