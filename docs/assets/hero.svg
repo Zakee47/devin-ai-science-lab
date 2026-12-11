@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="408" viewBox="0 0 1120 408" role="img" aria-labelledby="title desc">
+  <title id="title">Parallel Lab: one baseline, many experiments</title>
+  <desc id="desc">Five Devin sessions test different ideas against a shared baseline. Each produces a result PR, which the lead compares in a leaderboard PR.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1">
+      <stop stop-color="#131e32"/>
+      <stop offset="1" stop-color="#0b1424"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#7c9bc9" stroke-opacity=".12"/>
+    </pattern>
+    <path id="lanes" d="M296 236H354C401 236 408 144 459 144H497M296 236H354C401 236 408 190 459 190H497M296 236H497M296 236H354C401 236 408 282 459 282H497M296 236H354C401 236 408 328 459 328H497M649 144H689C740 144 747 236 794 236H825M649 190H689C740 190 747 236 794 236H825M649 236H825M649 282H689C740 282 747 236 794 236H825M649 328H689C740 328 747 236 794 236H825"/>
+    <style>
+      .mono { font: 600 13px ui-monospace, monospace; letter-spacing: 2px; }
+      .main { font: 700 32px system-ui, sans-serif; }
+      .label { font: 650 21px system-ui, sans-serif; }
+      .small { font: 15px system-ui, sans-serif; }
+      .signal { animation: flow 4s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -80; } }
+      @media (prefers-reduced-motion: reduce) { .signal { animation: none; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1118" height="406" rx="22" fill="url(#panel)" stroke="#364663" stroke-width="2"/>
+  <rect x="2" y="2" width="1116" height="404" rx="21" fill="url(#grid)"/>
+  <text x="48" y="47" class="mono" fill="#80f1c5">PARALLEL LAB / WORKFLOW</text>
+  <text x="48" y="89" class="main" fill="#f4f7ff">One baseline. Many experiments.</text>
+  <path d="M48 110H1072" stroke="#364663"/>
+  <use href="#lanes" fill="none" stroke="#4b6387" stroke-width="2"/>
+  <use href="#lanes" class="signal" fill="none" stroke="#80f1c5" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 73"/>
+  <g fill="#182741" stroke="#4b6387">
+    <rect x="48" y="179" width="248" height="114" rx="12"/>
+    <rect x="825" y="179" width="247" height="114" rx="12"/>
+    <rect x="497" y="126" width="152" height="36" rx="8"/>
+    <rect x="497" y="172" width="152" height="36" rx="8"/>
+    <rect x="497" y="218" width="152" height="36" rx="8"/>
+    <rect x="497" y="264" width="152" height="36" rx="8"/>
+    <rect x="497" y="310" width="152" height="36" rx="8"/>
+  </g>
+  <g class="mono" fill="#80f1c5">
+    <text x="69" y="207">01 / PREPARE</text>
+    <text x="846" y="207">03 / COMPARE</text>
+    <text x="573" y="379" text-anchor="middle">02 / FAN OUT · ONE PR PER IDEA</text>
+  </g>
+  <g class="label" fill="#f4f7ff">
+    <text x="69" y="240">Shared evaluation</text>
+    <text x="846" y="240">Leaderboard PR</text>
+  </g>
+  <g class="small" fill="#bbcbe0">
+    <text x="69" y="266">Fixed split · metric · baseline</text>
+    <text x="846" y="266">Results · uncertainty · links</text>
+    <g text-anchor="middle" fill="#f4f7ff">
+      <text x="573" y="150">Devin · Idea 01</text>
+      <text x="573" y="196">Devin · Idea 02</text>
+      <text x="573" y="242">Devin · Idea 03</text>
+      <text x="573" y="288">Devin · Idea 04</text>
+      <text x="573" y="334">Devin · Idea 05</text>
+    </g>
+  </g>
+</svg>
